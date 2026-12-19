@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.user
+*.bak
+*.exe
+*.dll
+*.WebView2/
+Profile/
